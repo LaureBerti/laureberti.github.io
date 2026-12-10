@@ -7,9 +7,9 @@ const referencesBibliographiques = [
       "Silvio S. Barreto",
       "Bárbara N. Flores Borum-Kren",
       "Victor J. L. Felix",
-      "Justino S. Rezende",
+      "Justino Sarmento Rezende",
       "Francy Baniwa",
-      "Elizângela C. A. Silva",
+      "Eliziângela C. A. Silva",
       "Aline Rochedo Pachamama (Churiah Puri)",
       "Cristina Caldas",
       "Mariana F. Cassino",
@@ -27,6 +27,55 @@ const referencesBibliographiques = [
   },
 
   {
+    titre: "Ecological Modelling 2026",
+    auteurs: [
+      "Laure Berti-Equille",
+      "Jessyca Janyny de Oliveira Saraiva-Maia",
+      "Joris Guérin",
+      "Pedro Cordeiro-Estrela",
+      "Nadjacleia Vilar Almeida",
+      "Milena Dutra da Silva",
+      "Valéria Romano",
+      "Rafael L. G. Raimundo",
+    ],
+  },
+
+  {
+    titre: "TLDKS LXII 2026",
+    auteurs: [
+      "Laure Berti-Equille",
+    ],
+  },
+
+  {
+    titre: "Neotropical Ichthyology 2026",
+    auteurs: [
+      "Viviana Márquez-Velásquez",
+      "Ricardo S. Rosa",
+      "Manoela Maria Ferreira Marinho",
+      "João Paulo Capretz Batista da Silva",
+      "Telton Pedro Anselmo Ramos",
+      "Ana Carolina Figueiredo Lacerda",
+      "Gabriel Beltrão",
+      "André Castro",
+      "Marcio Wanderson",
+      "Danielle Cristina Gamba",
+      "Laure Berti-Equille",
+      "Rafael L. G. Raimundo",
+    ],
+  },
+
+  {
+    titre: "SIGKDD Explorations 2026",
+    auteurs: [
+      "Grigor Bezirganyan",
+      "Sana Sellami",
+      "Laure Berti-Equille",
+      "Sébastien Fournier",
+    ],
+  },
+
+  {
     titre: "Machine Learning and Principles and Prac 2026",
     auteurs: [
       "Sara Mobsite",
@@ -39,7 +88,7 @@ const referencesBibliographiques = [
 
   {
     titre: "Conférence Francophone Reconnaissance de 2026",
-    auteurs: ["Célia Blondin", "Joris Guerin", "Laure Berti-Equille"],
+    auteurs: ["Célia Blondin", "Joris Guérin", "Laure Berti-Equille"],
   },
 
   {
@@ -57,7 +106,7 @@ const referencesBibliographiques = [
   {
     titre: "Ecological Informatics 2026",
     auteurs: [
-      "Joris Guerin",
+      "Joris Guérin",
       "Guilherme Longo",
       "Regina Nobre",
       "Célia Blondin",
@@ -139,7 +188,7 @@ const referencesBibliographiques = [
   {
     titre: "DILS 2005",
     auteurs: [
-      "Emilie Guerin",
+      "Emilie Guérin",
       "Gwenaëlle Marquet",
       "Anita Burgun",
       "Olivier Loréal",
@@ -798,7 +847,7 @@ const referencesBibliographiques = [
   },
   {
     titre: "AAAI 2022",
-    auteurs: ["Laure Berti-Equille", "Rafael L.G. Raimundo"],
+    auteurs: ["Laure Berti-Equille", "Rafael L. G. Raimundo"],
   },
   {
     titre: "Revue dEpidémiologie et de Santé Publique 2023",
@@ -806,7 +855,7 @@ const referencesBibliographiques = [
   },
   {
     titre: "Biodiversity Information Science and Standards 2023",
-    auteurs: ["Laure Berti-Equille", "Rafael L.G. Raimundo"],
+    auteurs: ["Laure Berti-Equille", "Rafael L. G. Raimundo"],
   },
   {
     titre: "IGARSS 2023",
